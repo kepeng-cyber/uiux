@@ -1,0 +1,421 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seduh Bumi — Kedai kopi dan roastery UMKM Yogyakarta yang menyajikan biji kopi single-origin petani Nusantara dan racikan minuman artisanal segar setiap hari.">
+  <title>Seduh Bumi — Roastery &amp; Kedai Kopi Lokal Nusantara</title>
+
+  <!-- Google Fonts: Playfair Display (Heading) & Plus Jakarta Sans (Body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Tautan Aksesibilitas untuk Navigasi Keyboard -->
+  <a class="skip-link" href="#konten-utama">Langsung ke konten utama</a>
+
+  <!-- =========================================================
+       1. HEADER & NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda Seduh Bumi">
+        <img src="icons/logo-seduhbumi.svg" alt="" width="40" height="40" class="brand-logo">
+        <span class="brand-text">
+          <strong>Seduh Bumi</strong>
+          <small>Roastery &amp; Kedai UMKM</small>
+        </span>
+      </a>
+
+      <!-- Checkbox toggle murni CSS untuk menu responsif mobile/tablet -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Buka atau tutup menu navigasi">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link">Beranda</a></li>
+          <li><a href="#layanan" class="nav-link">Layanan</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#keunggulan" class="nav-link">Tentang Kami</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+        <a href="#pesan" class="btn btn-primary nav-cta">Pesan Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- =========================================================
+         2. HERO SECTION
+         ========================================================= -->
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow-badge">100% Kopi Petani Lokal Nusantara</span>
+          <h1 class="hero-title">Hangatnya Seduhan Lokal, Segar Disangrai Setiap Pekan</h1>
+          <p class="hero-description">
+            Seduh Bumi menghadirkan biji kopi single-origin pilihan dari Gayo, Kintamani, hingga Toraja. Dirancang untuk menemani produktivitas harian Anda dengan cita rasa autentik langsung dari roastery UMKM Yogyakarta.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">
+              Jelajahi Menu
+              <img src="icons/icon-arrow-right.svg" alt="" width="18" height="18" class="btn-icon">
+            </a>
+            <a href="#keunggulan" class="btn btn-secondary">Kenali Cerita Kami</a>
+          </div>
+
+          <dl class="hero-metrics" aria-label="Pencapaian Seduh Bumi">
+            <div class="metric-item">
+              <dt>Petani Mitra</dt>
+              <dd>12+ Kebun Lokal</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Kualitas Sangrai</dt>
+              <dd>Fresh Weekly Batch</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Ulasan Pelanggan</dt>
+              <dd>4.9 / 5.0 (850+)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="assets/hero-coffee.jpg"
+            alt="Secangkir kopi seduh manual hangat dan segelas es kopi susu gula aren di atas meja kayu Seduh Bumi"
+            width="640"
+            height="520"
+            class="hero-image"
+          >
+          <figcaption class="hero-caption">
+            <strong>Batch Sangrai Terbaru:</strong> Arabika Gayo Pantan Musara &amp; Gula Aren Organik
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SECTION INFORMASI UTAMA / LAYANAN
+         ========================================================= -->
+    <section id="layanan" class="section services">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">Layanan Utama</span>
+          <h2 class="section-title">Dari Kedai Harian Hingga Suplai Kopi Kantor</h2>
+          <p class="section-subtitle">
+            Empat layanan utama Seduh Bumi untuk memenuhi kebutuhan penikmat kopi rumahan, pekerja kreatif, maupun acara komunitas Anda.
+          </p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="icon-badge">
+              <img src="icons/icon-cup.svg" alt="" width="24" height="24">
+            </div>
+            <h3>Kedai &amp; Racikan Harian</h3>
+            <p>Minuman kopi susu gula aren, manual brew V60, dan pilihan non-kopi segar tanpa pemanis buatan setiap hari.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="icon-badge">
+              <img src="icons/icon-beans.svg" alt="" width="24" height="24">
+            </div>
+            <h3>Biji Kopi Sangrai Segar</h3>
+            <p>Tersedia biji utuh maupun giling sesuai alat seduh Anda, dikemas dengan one-way valve agar aroma terjaga.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="icon-badge">
+              <img src="icons/icon-gift.svg" alt="" width="24" height="24">
+            </div>
+            <h3>Hampers &amp; Langganan</h3>
+            <p>Paket bingkisan UMKM estetik dan langganan kopi mingguan khusus untuk kantor, studio, maupun acara keluarga.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="icon-badge">
+              <img src="icons/icon-workshop.svg" alt="" width="24" height="24">
+            </div>
+            <h3>Kelas Seduh Rumahan</h3>
+            <p>Sesi belajar santai teknik dasar V60, French Press, dan kalibrasi rasa bersama barista setiap akhir pekan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION MENU UNGGULAN (PENDUKUNG INFORMASI UTAMA)
+         ========================================================= -->
+    <section id="menu" class="section menu-showcase">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">Favorit Pelanggan</span>
+          <h2 class="section-title">Menu &amp; Produk Unggulan</h2>
+          <p class="section-subtitle">
+            Racikan andalan dan biji kopi pilihan yang paling sering dipesan oleh pelanggan setia kami.
+          </p>
+        </header>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <figure class="menu-media">
+              <img
+                src="assets/kopi-aren.jpg"
+                alt="Segelas Es Kopi Susu Gula Aren Seduh Bumi dengan pusaran gula aren alami"
+                width="420"
+                height="320"
+                loading="lazy"
+              >
+              <span class="menu-tag">Terlaris</span>
+            </figure>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <h3>Es Kopi Bumi Gula Aren</h3>
+                <span class="menu-price">Rp 22.000</span>
+              </div>
+              <p>Perpaduan double espresso house blend, susu segar lokal, dan sirup gula aren organik yang lembut serta seimbang.</p>
+              <a href="#pesan" class="menu-link">Pesan Varian Ini &rarr;</a>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <figure class="menu-media">
+              <img
+                src="assets/beans-roast.jpg"
+                alt="Kemasan kraft biji kopi Arabika Nusantara sangrai segar di atas nampan kayu"
+                width="420"
+                height="320"
+                loading="lazy"
+              >
+              <span class="menu-tag menu-tag-sage">Single Origin</span>
+            </figure>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <h3>Arabika Gayo Honey 250g</h3>
+                <span class="menu-price">Rp 88.000</span>
+              </div>
+              <p>Profil sangrai medium dengan catatan rasa cokelat susu, karamel, dan keasaman buah tropis yang bersih.</p>
+              <a href="#pesan" class="menu-link">Pilih Ukuran Giling &rarr;</a>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <figure class="menu-media">
+              <img
+                src="assets/v60-kintamani.jpg"
+                alt="Server kaca V60 manual brew dan cangkir keramik berisi kopi filter Kintamani di atas meja kayu"
+                width="420"
+                height="320"
+                loading="lazy"
+              >
+              <span class="menu-tag">Manual Brew</span>
+            </figure>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <h3>Seduh V60 Kintamani</h3>
+                <span class="menu-price">Rp 26.000</span>
+              </div>
+              <p>Diseduh presisi per cangkir untuk menonjolkan aroma jeruk segar, madu bunga kopi, dan aftertaste yang manis.</p>
+              <a href="#pesan" class="menu-link">Reservasi Meja Brew &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. SECTION TENTANG ATAU KEUNGGULAN
+         ========================================================= -->
+    <section id="keunggulan" class="section about">
+      <div class="container about-grid">
+        <figure class="about-media">
+          <img
+            src="assets/roastery-story.jpg"
+            alt="Proses penyeduhan manual brew di kedai Seduh Bumi oleh barista lokal"
+            width="580"
+            height="460"
+            loading="lazy"
+            class="about-image"
+          >
+          <figcaption class="about-quote">
+            <blockquote>
+              &ldquo;Kopinya konsisten harum, tidak terlalu pahit di lambung, dan ruang kerjanya nyaman untuk diskusi.&rdquo;
+            </blockquote>
+            <cite>&mdash; Nadia Putri, Desainer Grafis Yogyakarta</cite>
+          </figcaption>
+        </figure>
+
+        <div class="about-content">
+          <span class="section-kicker">Mengapa Seduh Bumi</span>
+          <h2 class="section-title">Dari Kebun Petani Nusantara Langsung ke Cangkir Anda</h2>
+          <p class="about-lead">
+            Berdiri sejak 2022 sebagai UMKM roastery mandiri di Yogyakarta, kami percaya secangkir kopi yang nikmat lahir dari rantai pasok yang jujur dan proses sangrai yang cermat.
+          </p>
+
+          <ul class="advantage-list">
+            <li class="advantage-item">
+              <span class="advantage-icon">
+                <img src="icons/icon-handshake.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <h3>Kemitraan Adil Petani Lokal</h3>
+                <p>Pembelian biji hijau langsung dari koperasi petani Aceh, Bali, dan Sulawesi dengan harga panen yang layak.</p>
+              </div>
+            </li>
+
+            <li class="advantage-item">
+              <span class="advantage-icon">
+                <img src="icons/icon-flame.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <h3>Sangrai Skala Kecil (Small-Batch)</h3>
+                <p>Setiap batch disangrai maksimal 5 kg per siklus untuk menjaga kematangan merata dan kesegaran aroma.</p>
+              </div>
+            </li>
+
+            <li class="advantage-item">
+              <span class="advantage-icon">
+                <img src="icons/icon-leaf.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <h3>Kemasan Ramah Lingkungan</h3>
+                <p>Gelas takeaway berbahan kertas daur ulang dan insentif potongan Rp 3.000 bagi pelanggan pembawa tumbler.</p>
+              </div>
+            </li>
+
+            <li class="advantage-item">
+              <span class="advantage-icon">
+                <img src="icons/icon-award.svg" alt="" width="24" height="24">
+              </span>
+              <div>
+                <h3>Kurasi Rasa &amp; Konsistensi Barista</h3>
+                <p>Standar kalibrasi resep harian memastikan rasa yang sama baiknya setiap kali Anda datang berkunjung.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. CALL TO ACTION (CTA)
+         ========================================================= -->
+    <section id="pesan" class="section cta-section">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-copy">
+            <span class="cta-kicker">Siap Menikmati Seduhan Segar?</span>
+            <h2>Pesan Biji Kopi, Hampers UMKM, atau Reservasi Kelas Seduh</h2>
+            <p>
+              Tinggalkan detail pesanan atau pertanyaan Anda. Tim kami siap membantu memilihkan profil rasa yang paling sesuai dengan selera Anda dalam waktu kurang dari 15 menit pada jam operasional.
+            </p>
+            <div class="cta-badges">
+              <span>Gratis Ongkir Area Yogyakarta</span>
+              <span>Konsultasi Profil Giling Gratis</span>
+            </div>
+          </div>
+
+          <form class="cta-form" action="#pesan" method="get" aria-label="Formulir Pemesanan Cepat">
+            <div class="form-group">
+              <label for="nama-pelanggan">Nama Lengkap</label>
+              <input type="text" id="nama-pelanggan" name="nama" placeholder="Contoh: Raka Pratama" required>
+            </div>
+
+            <div class="form-group">
+              <label for="pilihan-layanan">Pilih Layanan / Produk</label>
+              <select id="pilihan-layanan" name="layanan" required>
+                <option value="">-- Pilih kebutuhan Anda --</option>
+                <option value="beans">Biji Kopi Sangrai 250g (Mulai Rp 85.000)</option>
+                <option value="minuman">Pre-Order Minuman Kedai &amp; Botol 1L</option>
+                <option value="hampers">Paket Hampers UMKM &amp; Kantor</option>
+                <option value="workshop">Pendaftaran Kelas Seduh Akhir Pekan</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="kontak-wa">Nomor WhatsApp</label>
+              <input type="tel" id="kontak-wa" name="whatsapp" placeholder="0812-xxxx-xxxx" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Kirim Permintaan Pesanan</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       6. FOOTER
+       ========================================================= -->
+  <footer id="kontak" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#beranda" class="brand brand-footer">
+          <img src="icons/logo-seduhbumi.svg" alt="" width="36" height="36">
+          <span class="brand-text">
+            <strong>Seduh Bumi</strong>
+            <small>Roastery &amp; Kedai UMKM</small>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Menghubungkan dedikasi petani kopi Nusantara dengan penikmat kopi di Yogyakarta melalui seduhan hangat, jujur, dan bersahabat.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Navigasi Cepat</h3>
+        <ul class="footer-links">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#layanan">Layanan Kami</a></li>
+          <li><a href="#menu">Menu Unggulan</a></li>
+          <li><a href="#keunggulan">Tentang &amp; Keunggulan</a></li>
+          <li><a href="#pesan">Formulir Pesanan</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Lokasi &amp; Jam Buka</h3>
+        <ul class="footer-info">
+          <li>
+            <img src="icons/icon-map-pin.svg" alt="" width="18" height="18">
+            <span>Jl. Kaliurang KM 6,5 No. 42, Sleman, DI Yogyakarta</span>
+          </li>
+          <li>
+            <img src="icons/icon-clock.svg" alt="" width="18" height="18">
+            <span>Senin &ndash; Minggu: 08.00 &ndash; 22.00 WIB</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Hubungi Kami</h3>
+        <ul class="footer-info">
+          <li>
+            <img src="icons/icon-phone.svg" alt="" width="18" height="18">
+            <a href="tel:+6281234567890">+62 812-3456-7890</a>
+          </li>
+          <li>
+            <img src="icons/icon-instagram.svg" alt="" width="18" height="18">
+            <a href="#kontak">@seduhbumi.yk</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Seduh Bumi Roastery &amp; Kedai UMKM. Hak Cipta Dilindungi.</p>
+      <p class="footer-credit">Studi Kasus Evaluasi CPMK 3 &mdash; Desain Front-End UI/UX</p>
+    </div>
+  </footer>
+</body>
+</html>
